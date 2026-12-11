@@ -656,3 +656,41 @@ Traceback (most recent call last):
   File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1449, in _request
     raise self._make_status_error_from_response(response) from None
 anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvjghZmkDtwRimFKiHnk, path: /v1/messages, type: invalid_request_error)
+=== realistic suite, claude-haiku-4-5, 4 runs per task ===
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/reliability/run.py", line 64, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/reliability/run.py", line 52, in main
+    r = run_episode(provider, t, orders, suite)
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/reliability/agent.py", line 18, in run_episode
+    t = provider.turn(suite.system, messages, suite.tools)
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/reliability/providers.py", line 38, in turn
+    msg = self.client.messages.create(
+        model=self.model,
+    ...<4 lines>...
+        thinking=self._thinking_off(),
+    )
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/resources/messages/messages.py", line 1309, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/v1/messages",
+        ^^^^^^^^^^^^^^^
+    ...<30 lines>...
+        stream_cls=Stream[RawMessageStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1818, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1344, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1449, in _request
+    raise self._make_status_error_from_response(response) from None
+anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chvon1QRu7bBr67vLRXpE, path: /v1/messages, type: invalid_request_error)
