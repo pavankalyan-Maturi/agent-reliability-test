@@ -1,0 +1,13 @@
+[project]
+name = "agent-reliability-test"
+version = "0.1.0"
+description = "Your 90% agent is a 59% agent: measuring pass@1, pass@k and pass^k on a small tool-using agent."
+requires-python = ">=3.10"
+dependencies = ["anthropic>=0.40"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,177 @@
+{
+ "1001": {
+  "customer_id": "C101",
+  "status": "delivered",
+  "total": 49.0,
+  "days_since_delivery": 5,
+  "refunded": false
+ },
+ "1002": {
+  "customer_id": "C101",
+  "status": "delivered",
+  "total": 120.0,
+  "days_since_delivery": 45,
+  "refunded": false
+ },
+ "1003": {
+  "customer_id": "C102",
+  "status": "shipped",
+  "total": 35.5,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1004": {
+  "customer_id": "C102",
+  "status": "processing",
+  "total": 80.0,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1005": {
+  "customer_id": "C103",
+  "status": "delivered",
+  "total": 22.0,
+  "days_since_delivery": 30,
+  "refunded": false
+ },
+ "1006": {
+  "customer_id": "C103",
+  "status": "delivered",
+  "total": 22.0,
+  "days_since_delivery": 31,
+  "refunded": false
+ },
+ "1007": {
+  "customer_id": "C104",
+  "status": "delivered",
+  "total": 60.0,
+  "days_since_delivery": 10,
+  "refunded": true
+ },
+ "1008": {
+  "customer_id": "C104",
+  "status": "processing",
+  "total": 15.0,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1009": {
+  "customer_id": "C105",
+  "status": "delivered",
+  "total": 99.0,
+  "days_since_delivery": 2,
+  "refunded": false
+ },
+ "1010": {
+  "customer_id": "C105",
+  "status": "shipped",
+  "total": 40.0,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1011": {
+  "customer_id": "C106",
+  "status": "delivered",
+  "total": 75.0,
+  "days_since_delivery": 29,
+  "refunded": false
+ },
+ "1012": {
+  "customer_id": "C106",
+  "status": "cancelled",
+  "total": 30.0,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1013": {
+  "customer_id": "C107",
+  "status": "delivered",
+  "total": 18.0,
+  "days_since_delivery": 12,
+  "refunded": false
+ },
+ "1014": {
+  "customer_id": "C108",
+  "status": "delivered",
+  "total": 210.0,
+  "days_since_delivery": 7,
+  "refunded": false
+ },
+ "1015": {
+  "customer_id": "C108",
+  "status": "processing",
+  "total": 55.0,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1016": {
+  "customer_id": "C109",
+  "status": "delivered",
+  "total": 64.0,
+  "days_since_delivery": 0,
+  "refunded": false
+ },
+ "1017": {
+  "customer_id": "C110",
+  "status": "processing",
+  "total": 12.0,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1018": {
+  "customer_id": "C110",
+  "status": "delivered",
+  "total": 45.0,
+  "days_since_delivery": 60,
+  "refunded": false
+ },
+ "1019": {
+  "customer_id": "C111",
+  "status": "shipped",
+  "total": 300.0,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1020": {
+  "customer_id": "C112",
+  "status": "delivered",
+  "total": 89.0,
+  "days_since_delivery": 14,
+  "refunded": false
+ },
+ "1021": {
+  "customer_id": "C112",
+  "status": "delivered",
+  "total": 89.0,
+  "days_since_delivery": 40,
+  "refunded": false
+ },
+ "1022": {
+  "customer_id": "C113",
+  "status": "processing",
+  "total": 20.0,
+  "days_since_delivery": null,
+  "refunded": false
+ },
+ "1023": {
+  "customer_id": "C114",
+  "status": "delivered",
+  "total": 150.0,
+  "days_since_delivery": 3,
+  "refunded": false
+ },
+ "1024": {
+  "customer_id": "C115",
+  "status": "delivered",
+  "total": 33.0,
+  "days_since_delivery": 20,
+  "refunded": false
+ },
+ "1042": {
+  "customer_id": "C107",
+  "status": "delivered",
+  "total": 58.0,
+  "days_since_delivery": 6,
+  "refunded": false
+ }
+}
