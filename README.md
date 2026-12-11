@@ -9,6 +9,8 @@ The summary reports:
 - **pass^k** ("pass hat k"): all k runs succeed, which is what customers feel, because each customer gets a single run
 - the **flaky middle**: tasks that pass in some runs and fail in others
 
+The recording: [docs/demo-recording.mp4](https://github.com/pavankalyan-Maturi/agent-reliability-test/raw/main/docs/demo-recording.mp4) (56 seconds, one continuous take recorded in GitHub Actions with vhs).
+
 This repository supports a video proposal for the Jam with AI channel: "AI Agent Reliability: 5 Concepts Explained in 11 Minutes".
 
 ## Results (11 December 2026)
@@ -23,7 +25,7 @@ Measured with the Anthropic API from GitHub Actions. Raw runs are in `results/*.
 
 - **Haiku 4.5:** 13 tasks always passed, 3 never passed and 14 were in the flaky middle. Of the 36 failed runs, 18 got the refunds wrong (for example, refunding a vacuum delivered 91 days ago when the faulty-item window is 90 days, or missing a refund that was due) and 18 ended without sending the customer a message.
 - **The shortcut vs the measurement:** if every task passed 70% of the time independently, pass^4 would be 0.70^4 = 24%. The measured pass^4 is 43%, because failures cluster in some tasks. It is still far below pass@1: the gap measures flakiness.
-- **Haiku 5.5:** all 480 runs passed (240 realistic, 240 simple). With 0 failures in 240 runs, the per-run failure rate on these tasks is very likely below 1.25% (the "rule of three": 3/240).
+- **Haiku 5.5:** all 480 runs passed (240 realistic, 240 simple). With 0 failures in 240 realistic runs, the per-run failure rate on these tasks is very likely below 1.25% (the "rule of three": 3/240).
 - The Haiku 4.5 experiment stopped during its fifth round when the API credit ran out, so it has 4 complete runs per task. The 14 runs of the unfinished round are saved but left out of the metrics, so every task has the same number of runs.
 
 ## The agent
@@ -71,14 +73,20 @@ In GitHub Actions, a commit message containing `[run-experiment]` runs `experime
 
 ## Expected output
 
+`uv run python -m reliability.summary results/realistic-claude-haiku-4-5.jsonl` prints (first lines; the per-task list follows):
+
 ```
 realistic suite, claude-haiku-4-5: 30 tasks x 4 runs = 120 runs
+(14 extra runs from an unfinished round are left out, so every task has 4 runs)
 
   k   pass@k   pass^k     p1^k  pass^k
   1    70.0%    70.0%    70.0%  ############################
   2    83.9%    56.1%    49.0%  ######################
   3    89.2%    47.5%    34.3%  ###################
   4    90.0%    43.3%    24.0%  #################
+
+pass@k: at least one of k runs passed.  pass^k: all k runs passed.
+p1^k: what pass^k would be if every task had the same pass rate (the 0.9^5 shortcut).
 
 Always passed: 13 tasks.  Never passed: 3 ['R08', 'R16', 'R25'].
 Flaky middle (passed some runs, failed others): 14 tasks

@@ -1,4 +1,4 @@
 {
-  "note": "Each entry runs every task of a suite the given number of times and appends to results/<suite>-<model>.jsonl. Push a commit with [run-experiment] in its message to run it in GitHub Actions. Earlier runs: simple and realistic suites on claude-haiku-5-5, realistic on claude-haiku-4-5 (4 rounds, stopped in round 5 when the credit ran out).",
-  "runs": [{"suite": "realistic", "model": "claude-haiku-4-5", "runs": 4}]
+  "note": "Each entry runs every task of a suite the given number of times. Push a commit with [run-experiment] in its message to run it in GitHub Actions. Earlier runs: simple and realistic suites on claude-haiku-5-5 (2026-12-11).",
+  "runs": [{"suite": "realistic", "model": "claude-haiku-4-5", "runs": 8}]
 }
