@@ -35,6 +35,9 @@ def summarise(model: str, rows: list[dict]) -> str:
     p1 = averaged(nc, 1, pass_hat_k)
 
     lines = [f"{model}: {len(per_task)} tasks x {n} runs = {len(per_task) * n} runs"]
+    extra = sum(len(v) - n for v in per_task.values())
+    if extra:
+        lines.append(f"({extra} extra runs from an unfinished round are left out, so every task has {n} runs)")
     lines.append("")
     lines.append(f"{'k':>3}  {'pass@k':>7}  {'pass^k':>7}  {'p1^k':>7}  pass^k")
     for k in range(1, n + 1):
@@ -54,14 +57,20 @@ def summarise(model: str, rows: list[dict]) -> str:
     for t, c in flaky:
         lines.append(f"  {t}: {c}/{n}  {bar(c / n, 16)}")
 
-    reasons = Counter(r["reason"].split(":")[0].split(" [")[0] for r in rows if not r["passed"])
+    seen: Counter = Counter()
+    used = []  # the first n runs of every task: the ones the metrics above use
+    for r in rows:
+        seen[r["task"]] += 1
+        if seen[r["task"]] <= n:
+            used.append(r)
+    reasons = Counter(r["reason"].split(":")[0].split(" [")[0] for r in used if not r["passed"])
     if reasons:
         lines.append("")
         lines.append("Why runs failed:")
         for reason, count in reasons.most_common(6):
             lines.append(f"  {count:>3}  {reason}")
 
-    tin = sum(r["input_tokens"] for r in rows)
+    tin = sum(r["input_tokens"] for r in rows)  # tokens and cost count every run, used or not
     tout = sum(r["output_tokens"] for r in rows)
     c = cost(model.split(", ")[-1], tin, tout)
     lines.append("")

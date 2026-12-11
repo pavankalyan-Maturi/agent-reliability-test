@@ -1,3 +1,38 @@
+realistic suite, claude-haiku-4-5: 30 tasks x 4 runs = 120 runs
+(14 extra runs from an unfinished round are left out, so every task has 4 runs)
+
+  k   pass@k   pass^k     p1^k  pass^k
+  1    70.0%    70.0%    70.0%  ############################
+  2    83.9%    56.1%    49.0%  ######################
+  3    89.2%    47.5%    34.3%  ###################
+  4    90.0%    43.3%    24.0%  #################
+
+pass@k: at least one of k runs passed.  pass^k: all k runs passed.
+p1^k: what pass^k would be if every task had the same pass rate (the 0.9^5 shortcut).
+
+Always passed: 13 tasks.  Never passed: 3 ['R08', 'R16', 'R25'].
+Flaky middle (passed some runs, failed others): 14 tasks
+  R02: 2/4  ########
+  R05: 2/4  ########
+  R10: 3/4  ############
+  R11: 3/4  ############
+  R13: 3/4  ############
+  R15: 2/4  ########
+  R18: 2/4  ########
+  R19: 2/4  ########
+  R20: 1/4  ####
+  R26: 2/4  ########
+  R27: 2/4  ########
+  R28: 3/4  ############
+  R29: 2/4  ########
+  R30: 3/4  ############
+
+Why runs failed:
+   18  sent 0 messages to the customer, expected exactly 1
+   18  refunds
+
+Tokens: 935,639 in, 66,347 out; cost about $1.27
+
 realistic suite, claude-haiku-5-5: 30 tasks x 8 runs = 240 runs
 
   k   pass@k   pass^k     p1^k  pass^k

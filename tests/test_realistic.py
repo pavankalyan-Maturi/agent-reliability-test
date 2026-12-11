@@ -69,3 +69,17 @@ def test_grade_checks_amounts_and_shipping():
 def test_tools_do_not_enforce_the_policy():
     s = _store_after([("issue_refund", {"order_id": "O-5003", "sku": "BTL-03", "amount": 24})])
     assert s.refunds == [("O-5003", "BTL-03", "24.00")]
+
+
+def test_show_prints_a_saved_run(tmp_path, capsys, monkeypatch):
+    import json, sys
+    from reliability import show
+    p = FakeProvider(slip=0.0)
+    r = run_episode(p, R.load_tasks("R16")[0], ORDERS, SUITE)
+    r.update({"suite": "realistic", "model": "fake", "run": 1})
+    f = tmp_path / "x.jsonl"
+    f.write_text(json.dumps(r) + "\n")
+    monkeypatch.setattr(sys, "argv", ["show", str(f), "R16"])
+    show.main()
+    out = capsys.readouterr().out
+    assert "get_order(order_id=O-5009)" in out and "Grade: PASS" in out
