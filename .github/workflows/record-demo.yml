@@ -1,0 +1,34 @@
+name: Record demo
+
+# Records an unedited terminal video of a live run when a commit message
+# contains [record-demo], then commits docs/demo-recording.mp4 back.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  record:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[record-demo]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - name: Record the terminal
+        uses: charmbracelet/vhs-action@v2
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        with:
+          path: docs/demo.tape
+      - name: Commit the recording back to the repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f docs/demo-recording.mp4 results/live-demo.jsonl || true
+          git commit -m "Add demo recording from run ${{ github.run_number }}" || echo "nothing to commit"
+          git pull --rebase && git push

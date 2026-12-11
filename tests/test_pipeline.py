@@ -23,7 +23,7 @@ def test_slipping_agent_shows_the_gap(tmp_path):
                 r = run_episode(p, t, orders)
                 r.update({"model": "fake", "run": run})
                 f.write(json.dumps(r) + "\n")
-    text = summarise("fake", load([out])["fake"])
+    text = summarise("fake", load([out])["simple suite, fake"])
     assert "30 tasks x 8 runs" in text
     assert "Flaky middle" in text
     # with mistakes in about 20% of runs, pass^8 must sit far below pass@1

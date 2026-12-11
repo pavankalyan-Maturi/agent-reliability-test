@@ -33,10 +33,10 @@ jobs:
         run: |
           set -eo pipefail
           mkdir -p results
-          python3 -c 'import json; [print(r["model"], r["runs"]) for r in json.load(open("experiment.json"))["runs"]]' > runs.txt
-          while read model runs; do
-            echo "=== $model, $runs runs per task ===" | tee -a results/experiment_log.txt
-            uv run python -m reliability.run --model "$model" --runs "$runs" 2>&1 | tee -a results/experiment_log.txt
+          python3 -c 'import json; [print(r.get("suite", "realistic"), r["model"], r["runs"]) for r in json.load(open("experiment.json"))["runs"]]' > runs.txt
+          while read suite model runs; do
+            echo "=== $suite suite, $model, $runs runs per task ===" | tee -a results/experiment_log.txt
+            uv run python -m reliability.run --suite "$suite" --model "$model" --runs "$runs" 2>&1 | tee -a results/experiment_log.txt
           done < runs.txt
           uv run python -m reliability.summary | tee results/summary.txt
       - name: Commit results back to the repo

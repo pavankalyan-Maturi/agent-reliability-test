@@ -1,0 +1,320 @@
+{
+ "O-5001": {
+  "customer_id": "C201",
+  "status": "delivered",
+  "order_date": "2026-02-27",
+  "delivered_date": "2026-03-02",
+  "shipping_fee": 4.99,
+  "items": [
+   {
+    "sku": "HDP-01",
+    "name": "Wireless headphones",
+    "price": 79.99,
+    "final_sale": false
+   },
+   {
+    "sku": "CBL-02",
+    "name": "USB-C cable",
+    "price": 12.99,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5002": {
+  "customer_id": "C202",
+  "status": "delivered",
+  "order_date": "2026-02-10",
+  "delivered_date": "2026-02-14",
+  "shipping_fee": 0.0,
+  "items": [
+   {
+    "sku": "JKT-11",
+    "name": "Rain jacket",
+    "price": 120.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5003": {
+  "customer_id": "C203",
+  "status": "delivered",
+  "order_date": "2026-02-09",
+  "delivered_date": "2026-02-13",
+  "shipping_fee": 3.99,
+  "items": [
+   {
+    "sku": "BTL-03",
+    "name": "Steel water bottle",
+    "price": 24.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5004": {
+  "customer_id": "C204",
+  "status": "delivered",
+  "order_date": "2026-01-06",
+  "delivered_date": "2026-01-10",
+  "shipping_fee": 5.99,
+  "items": [
+   {
+    "sku": "KTL-07",
+    "name": "Electric kettle",
+    "price": 49.9,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5005": {
+  "customer_id": "C205",
+  "status": "processing",
+  "order_date": "2026-03-15",
+  "delivered_date": null,
+  "shipping_fee": 4.99,
+  "items": [
+   {
+    "sku": "LMP-02",
+    "name": "Desk lamp",
+    "price": 35.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5006": {
+  "customer_id": "C205",
+  "status": "shipped",
+  "order_date": "2026-03-12",
+  "delivered_date": null,
+  "shipping_fee": 2.99,
+  "items": [
+   {
+    "sku": "DSK-01",
+    "name": "Desk mat",
+    "price": 22.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5007": {
+  "customer_id": "C206",
+  "status": "delivered",
+  "order_date": "2026-03-06",
+  "delivered_date": "2026-03-10",
+  "shipping_fee": 7.5,
+  "items": [
+   {
+    "sku": "SNK-40",
+    "name": "Running shoes",
+    "price": 95.0,
+    "final_sale": true
+   },
+   {
+    "sku": "SCK-03",
+    "name": "Running socks",
+    "price": 9.99,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5008": {
+  "customer_id": "C207",
+  "status": "delivered",
+  "order_date": "2026-02-16",
+  "delivered_date": "2026-02-20",
+  "shipping_fee": 6.5,
+  "items": [
+   {
+    "sku": "MUG-05",
+    "name": "Ceramic mug",
+    "price": 14.0,
+    "final_sale": false
+   },
+   {
+    "sku": "PLT-02",
+    "name": "Plate set",
+    "price": 42.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": [
+   {
+    "sku": "MUG-05",
+    "amount": 14.0,
+    "date": "2026-02-25"
+   }
+  ]
+ },
+ "O-5009": {
+  "customer_id": "C208",
+  "status": "delivered",
+  "order_date": "2025-12-11",
+  "delivered_date": "2025-12-15",
+  "shipping_fee": 8.0,
+  "items": [
+   {
+    "sku": "VAC-01",
+    "name": "Hand vacuum",
+    "price": 89.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5010": {
+  "customer_id": "C209",
+  "status": "delivered",
+  "order_date": "2026-03-09",
+  "delivered_date": "2026-03-12",
+  "shipping_fee": 4.99,
+  "items": [
+   {
+    "sku": "BKP-02",
+    "name": "Backpack (black)",
+    "price": 64.99,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5011": {
+  "customer_id": "C210",
+  "status": "delivered",
+  "order_date": "2026-02-25",
+  "delivered_date": "2026-02-28",
+  "shipping_fee": 3.5,
+  "items": [
+   {
+    "sku": "YGM-01",
+    "name": "Yoga mat",
+    "price": 39.95,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5012": {
+  "customer_id": "C210",
+  "status": "delivered",
+  "order_date": "2026-03-05",
+  "delivered_date": "2026-03-08",
+  "shipping_fee": 2.5,
+  "items": [
+   {
+    "sku": "YGB-02",
+    "name": "Yoga block",
+    "price": 11.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5013": {
+  "customer_id": "C211",
+  "status": "delivered",
+  "order_date": "2026-02-11",
+  "delivered_date": "2026-02-16",
+  "shipping_fee": 19.0,
+  "items": [
+   {
+    "sku": "CHR-09",
+    "name": "Office chair",
+    "price": 249.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5014": {
+  "customer_id": "C212",
+  "status": "delivered",
+  "order_date": "2026-02-26",
+  "delivered_date": "2026-03-01",
+  "shipping_fee": 3.49,
+  "items": [
+   {
+    "sku": "TBC-04",
+    "name": "Tablet case",
+    "price": 27.99,
+    "final_sale": false
+   },
+   {
+    "sku": "SCR-05",
+    "name": "Screen protector",
+    "price": 8.49,
+    "final_sale": true
+   }
+  ],
+  "refunds": []
+ },
+ "O-5015": {
+  "customer_id": "C213",
+  "status": "processing",
+  "order_date": "2026-03-14",
+  "delivered_date": null,
+  "shipping_fee": 3.0,
+  "items": [
+   {
+    "sku": "BOK-01",
+    "name": "Notebook set",
+    "price": 18.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5016": {
+  "customer_id": "C213",
+  "status": "delivered",
+  "order_date": "2026-01-28",
+  "delivered_date": "2026-02-01",
+  "shipping_fee": 4.5,
+  "items": [
+   {
+    "sku": "PEN-02",
+    "name": "Fountain pen",
+    "price": 56.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5017": {
+  "customer_id": "C201",
+  "status": "delivered",
+  "order_date": "2026-02-06",
+  "delivered_date": "2026-02-10",
+  "shipping_fee": 5.0,
+  "items": [
+   {
+    "sku": "SPK-03",
+    "name": "Bluetooth speaker",
+    "price": 45.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ },
+ "O-5018": {
+  "customer_id": "C214",
+  "status": "delivered",
+  "order_date": "2025-12-12",
+  "delivered_date": "2025-12-16",
+  "shipping_fee": 6.0,
+  "items": [
+   {
+    "sku": "BLN-01",
+    "name": "Blender",
+    "price": 69.0,
+    "final_sale": false
+   }
+  ],
+  "refunds": []
+ }
+}

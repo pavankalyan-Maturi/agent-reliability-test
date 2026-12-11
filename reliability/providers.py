@@ -64,13 +64,8 @@ class FakeProvider:
         self.rng = random.Random(seed)
         self._plan: list[dict] | None = None
 
-    def start(self, task: dict, orders: dict) -> None:
-        from .policy import expected_outcome
-
-        refunds, cancels = expected_outcome(task, orders)
-        plan = [{"name": "get_order", "input": {"order_id": oid}} for _, oid in task["asks"]]
-        plan += [{"name": "issue_refund", "input": {"order_id": o}} for o in refunds]
-        plan += [{"name": "cancel_order", "input": {"order_id": o}} for o in cancels]
+    def start(self, task: dict, orders: dict, suite) -> None:
+        plan = suite.plan(task, orders)
         if self.rng.random() >= self.slip:
             plan.append({"name": "send_message", "input": {"customer_id": task["customer_id"], "text": "Done."}})
         self._plan = plan

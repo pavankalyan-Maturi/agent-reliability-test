@@ -18,7 +18,7 @@ def load(paths: list[Path]) -> dict[str, list[dict]]:
         for line in path.read_text().splitlines():
             if line.strip():
                 r = json.loads(line)
-                by_model[r["model"]].append(r)
+                by_model[f'{r.get("suite", "simple")} suite, {r["model"]}'].append(r)
     return by_model
 
 
@@ -63,7 +63,7 @@ def summarise(model: str, rows: list[dict]) -> str:
 
     tin = sum(r["input_tokens"] for r in rows)
     tout = sum(r["output_tokens"] for r in rows)
-    c = cost(model, tin, tout)
+    c = cost(model.split(", ")[-1], tin, tout)
     lines.append("")
     lines.append(f"Tokens: {tin:,} in, {tout:,} out" + (f"; cost about ${c:.2f}" if c is not None else ""))
     return "\n".join(lines)

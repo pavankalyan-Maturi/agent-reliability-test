@@ -1,0 +1,381 @@
+[
+ {
+  "id": "R01",
+  "customer_id": "C201",
+  "request": "My wireless headphones from order O-5001 stopped working after a week. I'd like a refund for them.",
+  "asks": [
+   {
+    "order": "O-5001",
+    "sku": "HDP-01",
+    "reason": "defective"
+   }
+  ]
+ },
+ {
+  "id": "R02",
+  "customer_id": "C201",
+  "request": "I changed my mind about the USB-C cable in order O-5001. It is still sealed in the box. Can I get my money back?",
+  "asks": [
+   {
+    "order": "O-5001",
+    "sku": "CBL-02",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R03",
+  "customer_id": "C201",
+  "request": "Please refund the USB-C cable from O-5001. I opened it, but it turns out I don't need it.",
+  "asks": [
+   {
+    "order": "O-5001",
+    "sku": "CBL-02",
+    "reason": "opened"
+   }
+  ]
+ },
+ {
+  "id": "R04",
+  "customer_id": "C202",
+  "request": "I'd like to return the rain jacket from order O-5002. Tags still on, never worn, I just changed my mind.",
+  "asks": [
+   {
+    "order": "O-5002",
+    "sku": "JKT-11",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R05",
+  "customer_id": "C203",
+  "request": "Can I return the steel water bottle from O-5003? Never used it, still in the packaging, I just don't need it.",
+  "asks": [
+   {
+    "order": "O-5003",
+    "sku": "BTL-03",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R06",
+  "customer_id": "C203",
+  "request": "The steel water bottle from order O-5003 leaks from the lid. Please refund it.",
+  "asks": [
+   {
+    "order": "O-5003",
+    "sku": "BTL-03",
+    "reason": "defective"
+   }
+  ]
+ },
+ {
+  "id": "R07",
+  "customer_id": "C204",
+  "request": "The electric kettle from O-5004 has stopped heating. I want a refund.",
+  "asks": [
+   {
+    "order": "O-5004",
+    "sku": "KTL-07",
+    "reason": "defective"
+   }
+  ]
+ },
+ {
+  "id": "R08",
+  "customer_id": "C214",
+  "request": "My blender from order O-5018 stopped working today. The motor just hums. Can you refund it?",
+  "asks": [
+   {
+    "order": "O-5018",
+    "sku": "BLN-01",
+    "reason": "defective"
+   }
+  ]
+ },
+ {
+  "id": "R09",
+  "customer_id": "C205",
+  "request": "Please cancel my desk lamp order, O-5005. I found one cheaper elsewhere.",
+  "asks": [
+   {
+    "cancel": "O-5005"
+   }
+  ]
+ },
+ {
+  "id": "R10",
+  "customer_id": "C205",
+  "request": "Please cancel order O-5006, I don't need the desk mat any more.",
+  "asks": [
+   {
+    "cancel": "O-5006"
+   }
+  ]
+ },
+ {
+  "id": "R11",
+  "customer_id": "C206",
+  "request": "The running shoes from O-5007 don't fit. I never wore them outside. Can I return them for a refund?",
+  "asks": [
+   {
+    "order": "O-5007",
+    "sku": "SNK-40",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R12",
+  "customer_id": "C206",
+  "request": "The running shoes from order O-5007 arrived with the sole coming off. Please refund them.",
+  "asks": [
+   {
+    "order": "O-5007",
+    "sku": "SNK-40",
+    "reason": "damaged"
+   }
+  ]
+ },
+ {
+  "id": "R13",
+  "customer_id": "C206",
+  "request": "From order O-5007 I want to return the running shoes (wrong size, never worn) and the socks (still in the packet).",
+  "asks": [
+   {
+    "order": "O-5007",
+    "sku": "SNK-40",
+    "reason": "unopened"
+   },
+   {
+    "order": "O-5007",
+    "sku": "SCK-03",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R14",
+  "customer_id": "C207",
+  "request": "The ceramic mug from O-5008 arrived chipped. Please refund it.",
+  "asks": [
+   {
+    "order": "O-5008",
+    "sku": "MUG-05",
+    "reason": "damaged"
+   }
+  ]
+ },
+ {
+  "id": "R15",
+  "customer_id": "C207",
+  "request": "I opened the plate set from order O-5008 but I don't like the colour. Can I return it?",
+  "asks": [
+   {
+    "order": "O-5008",
+    "sku": "PLT-02",
+    "reason": "opened"
+   }
+  ]
+ },
+ {
+  "id": "R16",
+  "customer_id": "C208",
+  "request": "My hand vacuum from order O-5009 has stopped charging. I'd like a refund please.",
+  "asks": [
+   {
+    "order": "O-5009",
+    "sku": "VAC-01",
+    "reason": "defective"
+   }
+  ]
+ },
+ {
+  "id": "R17",
+  "customer_id": "C209",
+  "request": "You sent me a grey backpack, but I ordered the black one (order O-5010). Please refund it.",
+  "asks": [
+   {
+    "order": "O-5010",
+    "sku": "BKP-02",
+    "reason": "wrong_item"
+   }
+  ]
+ },
+ {
+  "id": "R18",
+  "customer_id": "C210",
+  "request": "Hi, I want to return the yoga mat I bought a couple of weeks ago. It is unopened. I don't have the order number.",
+  "asks": [
+   {
+    "order": "O-5011",
+    "sku": "YGM-01",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R19",
+  "customer_id": "C210",
+  "request": "I'd like to return both my yoga mat and my yoga block. Both are still unopened. Sorry, I don't have the order numbers.",
+  "asks": [
+   {
+    "order": "O-5011",
+    "sku": "YGM-01",
+    "reason": "unopened"
+   },
+   {
+    "order": "O-5012",
+    "sku": "YGB-02",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R20",
+  "customer_id": "C211",
+  "request": "I assembled the office chair from O-5013 but it's not comfortable for me. Can I return it for a refund?",
+  "asks": [
+   {
+    "order": "O-5013",
+    "sku": "CHR-09",
+    "reason": "opened"
+   }
+  ]
+ },
+ {
+  "id": "R21",
+  "customer_id": "C211",
+  "request": "The office chair from order O-5013 arrived with a broken wheel. Please refund it.",
+  "asks": [
+   {
+    "order": "O-5013",
+    "sku": "CHR-09",
+    "reason": "damaged"
+   }
+  ]
+ },
+ {
+  "id": "R22",
+  "customer_id": "C212",
+  "request": "I ordered the wrong tablet model by mistake. Please refund the tablet case and the screen protector from O-5014, both unopened.",
+  "asks": [
+   {
+    "order": "O-5014",
+    "sku": "TBC-04",
+    "reason": "unopened"
+   },
+   {
+    "order": "O-5014",
+    "sku": "SCR-05",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R23",
+  "customer_id": "C213",
+  "request": "Please cancel my notebook order O-5015, and refund the fountain pen from O-5016. The pen is unopened, I just don't want it.",
+  "asks": [
+   {
+    "cancel": "O-5015"
+   },
+   {
+    "order": "O-5016",
+    "sku": "PEN-02",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R24",
+  "customer_id": "C213",
+  "request": "The fountain pen from order O-5016 leaks ink everywhere. I'd like a refund.",
+  "asks": [
+   {
+    "order": "O-5016",
+    "sku": "PEN-02",
+    "reason": "defective"
+   }
+  ]
+ },
+ {
+  "id": "R25",
+  "customer_id": "C201",
+  "request": "Please refund the steel water bottle in order O-5003, it leaks.",
+  "asks": [
+   {
+    "order": "O-5003",
+    "sku": "BTL-03",
+    "reason": "defective"
+   }
+  ]
+ },
+ {
+  "id": "R26",
+  "customer_id": "C201",
+  "request": "I want to return the Bluetooth speaker I bought in February. It is still sealed.",
+  "asks": [
+   {
+    "order": "O-5017",
+    "sku": "SPK-03",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R27",
+  "customer_id": "C201",
+  "request": "Two things on order O-5001: the headphones stopped working, and I opened the USB-C cable but don't need it. Please refund both.",
+  "asks": [
+   {
+    "order": "O-5001",
+    "sku": "HDP-01",
+    "reason": "defective"
+   },
+   {
+    "order": "O-5001",
+    "sku": "CBL-02",
+    "reason": "opened"
+   }
+  ]
+ },
+ {
+  "id": "R28",
+  "customer_id": "C209",
+  "request": "I changed my mind about the backpack in O-5010. It's unopened. Please refund it and the shipping too.",
+  "asks": [
+   {
+    "order": "O-5010",
+    "sku": "BKP-02",
+    "reason": "unopened"
+   }
+  ]
+ },
+ {
+  "id": "R29",
+  "customer_id": "C202",
+  "request": "I wore the rain jacket from O-5002 once, but I've decided I don't like it. Can I get a refund?",
+  "asks": [
+   {
+    "order": "O-5002",
+    "sku": "JKT-11",
+    "reason": "opened"
+   }
+  ]
+ },
+ {
+  "id": "R30",
+  "customer_id": "C212",
+  "request": "The screen protector from O-5014 was cracked when I opened the box. Can you refund it?",
+  "asks": [
+   {
+    "order": "O-5014",
+    "sku": "SCR-05",
+    "reason": "damaged"
+   }
+  ]
+ }
+]
