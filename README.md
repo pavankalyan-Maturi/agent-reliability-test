@@ -99,6 +99,10 @@ For a task with n runs and c successes (standard unbiased estimators, averaged o
 - `tests/test_realistic.py`: hand-checked labels for the edge cases, day counts, amount and shipping grading, that the tools do not enforce the policy, and that a perfect fake agent passes every task
 - `tests/test_policy_and_grade.py` and `tests/test_pipeline.py`: the same checks for the simple suite, and that a fake agent with a 20% slip rate shows pass^8 far below pass@1
 
+## Reused vs new
+
+All of the code was written for this project. It uses only the Anthropic Python SDK and the Python standard library (pytest for tests). The pass@k formula is the standard unbiased estimator from the Codex paper (Chen et al., 2021), and pass^k follows tau-bench.
+
 ## Limitation
 
 These are 30 single-turn tasks with a policy written to be unambiguous, 4 to 8 runs each. That is enough to show the gap between pass@1 and pass^k, not to benchmark a model. Real customer conversations are multi-turn, which tau-bench shows is harder, so a model that scores 100% here can still fail in production.
