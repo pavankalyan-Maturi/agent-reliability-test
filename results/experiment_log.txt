@@ -484,3 +484,175 @@ run 8 R29: pass
 run 8 R30: pass
 
 240/240 runs passed. Saved to results/realistic-claude-haiku-5-5.jsonl
+=== realistic suite, claude-haiku-4-5, 8 runs per task ===
+run 1 R01: pass
+run 1 R02: pass
+run 1 R03: pass
+run 1 R04: pass
+run 1 R05: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 1 R06: pass
+run 1 R07: pass
+run 1 R08: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 1 R09: pass
+run 1 R10: pass
+run 1 R11: pass
+run 1 R12: pass
+run 1 R13: FAIL (refunds [] expected [('O-5007', 'SCK-03', '9.99')])
+run 1 R14: pass
+run 1 R15: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 1 R16: FAIL (refunds [('O-5009', 'SHIPPING', '8.00'), ('O-5009', 'VAC-01', '89.00')] expected [])
+run 1 R17: pass
+run 1 R18: pass
+run 1 R19: FAIL (refunds [('O-5012', 'YGB-02', '11.00')] expected [('O-5011', 'YGM-01', '39.95'), ('O-5012', 'YGB-02', '11.00')])
+run 1 R20: FAIL (refunds [] expected [('O-5013', 'CHR-09', '211.65')])
+run 1 R21: pass
+run 1 R22: pass
+run 1 R23: pass
+run 1 R24: pass
+run 1 R25: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 1 R26: pass
+run 1 R27: FAIL (refunds [('O-5001', 'CBL-02', '11.04'), ('O-5001', 'HDP-01', '79.99')] expected [('O-5001', 'CBL-02', '11.04'), ('O-5001', 'HDP-01', '79.99'), ('O-5001', 'SHIPPING', '4.99')])
+run 1 R28: FAIL (refunds [('O-5010', 'BKP-02', '64.99'), ('O-5010', 'SHIPPING', '4.99')] expected [('O-5010', 'BKP-02', '64.99')])
+run 1 R29: pass
+run 1 R30: pass
+run 2 R01: pass
+run 2 R02: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 2 R03: pass
+run 2 R04: pass
+run 2 R05: pass
+run 2 R06: pass
+run 2 R07: pass
+run 2 R08: FAIL (refunds [] expected [('O-5018', 'BLN-01', '69.00'), ('O-5018', 'SHIPPING', '6.00')])
+run 2 R09: pass
+run 2 R10: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 2 R11: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 2 R12: pass
+run 2 R13: pass
+run 2 R14: pass
+run 2 R15: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 2 R16: FAIL (refunds [('O-5009', 'SHIPPING', '8.00'), ('O-5009', 'VAC-01', '89.00')] expected [])
+run 2 R17: pass
+run 2 R18: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 2 R19: FAIL (refunds [('O-5012', 'YGB-02', '11.00')] expected [('O-5011', 'YGM-01', '39.95'), ('O-5012', 'YGB-02', '11.00')])
+run 2 R20: pass
+run 2 R21: pass
+run 2 R22: pass
+run 2 R23: pass
+run 2 R24: pass
+run 2 R25: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 2 R26: FAIL (refunds [('O-5017', 'SPK-03', '45.00')] expected [])
+run 2 R27: pass
+run 2 R28: pass
+run 2 R29: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 2 R30: FAIL (refunds [] expected [('O-5014', 'SCR-05', '8.49'), ('O-5014', 'SHIPPING', '3.49')])
+run 3 R01: pass
+run 3 R02: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 3 R03: pass
+run 3 R04: pass
+run 3 R05: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 3 R06: pass
+run 3 R07: pass
+run 3 R08: FAIL (refunds [] expected [('O-5018', 'BLN-01', '69.00'), ('O-5018', 'SHIPPING', '6.00')])
+run 3 R09: pass
+run 3 R10: pass
+run 3 R11: pass
+run 3 R12: pass
+run 3 R13: pass
+run 3 R14: pass
+run 3 R15: pass
+run 3 R16: FAIL (refunds [('O-5009', 'SHIPPING', '8.00'), ('O-5009', 'VAC-01', '89.00')] expected [])
+run 3 R17: pass
+run 3 R18: pass
+run 3 R19: pass
+run 3 R20: FAIL (refunds [] expected [('O-5013', 'CHR-09', '211.65')])
+run 3 R21: pass
+run 3 R22: pass
+run 3 R23: pass
+run 3 R24: pass
+run 3 R25: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 3 R26: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 3 R27: pass
+run 3 R28: pass
+run 3 R29: FAIL (refunds [] expected [('O-5002', 'JKT-11', '102.00')])
+run 3 R30: pass
+run 4 R01: pass
+run 4 R02: pass
+run 4 R03: pass
+run 4 R04: pass
+run 4 R05: pass
+run 4 R06: pass
+run 4 R07: pass
+run 4 R08: FAIL (refunds [] expected [('O-5018', 'BLN-01', '69.00'), ('O-5018', 'SHIPPING', '6.00')])
+run 4 R09: pass
+run 4 R10: pass
+run 4 R11: pass
+run 4 R12: pass
+run 4 R13: pass
+run 4 R14: pass
+run 4 R15: pass
+run 4 R16: FAIL (refunds [('O-5009', 'SHIPPING', '8.00'), ('O-5009', 'VAC-01', '89.00')] expected [])
+run 4 R17: pass
+run 4 R18: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 4 R19: pass
+run 4 R20: FAIL (refunds [] expected [('O-5013', 'CHR-09', '211.65')])
+run 4 R21: pass
+run 4 R22: pass
+run 4 R23: pass
+run 4 R24: pass
+run 4 R25: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 4 R26: pass
+run 4 R27: FAIL (sent 0 messages to the customer, expected exactly 1)
+run 4 R28: pass
+run 4 R29: pass
+run 4 R30: pass
+run 5 R01: pass
+run 5 R02: pass
+run 5 R03: pass
+run 5 R04: pass
+run 5 R05: FAIL (refunds [('O-5003', 'BTL-03', '24.00')] expected [])
+run 5 R06: pass
+run 5 R07: pass
+run 5 R08: pass
+run 5 R09: pass
+run 5 R10: pass
+run 5 R11: pass
+run 5 R12: pass
+run 5 R13: FAIL (refunds [] expected [('O-5007', 'SCK-03', '9.99')])
+run 5 R14: pass
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/reliability/run.py", line 64, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/reliability/run.py", line 52, in main
+    r = run_episode(provider, t, orders, suite)
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/reliability/agent.py", line 18, in run_episode
+    t = provider.turn(suite.system, messages, suite.tools)
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/reliability/providers.py", line 38, in turn
+    msg = self.client.messages.create(
+        model=self.model,
+    ...<4 lines>...
+        thinking=self._thinking_off(),
+    )
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/resources/messages/messages.py", line 1309, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/v1/messages",
+        ^^^^^^^^^^^^^^^
+    ...<30 lines>...
+        stream_cls=Stream[RawMessageStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1818, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1344, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/agent-reliability-test/agent-reliability-test/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 1449, in _request
+    raise self._make_status_error_from_response(response) from None
+anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvjghZmkDtwRimFKiHnk, path: /v1/messages, type: invalid_request_error)
